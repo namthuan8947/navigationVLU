@@ -564,73 +564,70 @@ if (typeof window !== 'undefined') {
 
 <body class="min-h-screen flex flex-col bg-slate-50 text-slate-900 text-base">
 
-  <!-- ==================== HEADER ==================== -->
-  <header class="sticky top-0 z-40 bg-gradient-to-r from-[#101B30] via-[#1B2A4A] to-[#101B30] text-white shadow-lg border-b-[3px] border-vlu-red">
-    <div class="max-w-4xl mx-auto px-3 sm:px-4 py-2 sm:py-2.5 flex items-center justify-between gap-2.5 sm:gap-3">
-      
-      <!-- Logo & Tiêu đề -->
-      <div class="flex items-center gap-2 sm:gap-3.5 min-w-0">
-        <!-- Logo Badge Răng Hàm Mặt -->
-        <div class="w-9 h-9 sm:w-11 sm:h-11 rounded-xl sm:rounded-2xl bg-gradient-to-br from-[#E01A39] via-vlu-red to-[#9B0A20] flex items-center justify-center font-bold shadow-md shadow-red-950/40 border border-white/20 flex-shrink-0">
-          <svg class="w-5 h-5 sm:w-6 sm:h-6 text-white drop-shadow-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M12 2C8.5 2 6 4.5 6 8c0 4 2 8 3.5 11.5.5 1 1.5 2.5 2.5 2.5s2-1.5 2.5-2.5C16 16 18 12 18 8c0-3.5-2.5-6-6-6Z"/>
-            <path d="M9 8c.5-1.5 1.5-2 3-2s2.5.5 3 2"/>
-          </svg>
-        </div>
-
-        <div class="min-w-0">
-          <!-- Nhãn đơn vị & Cơ sở -->
-          <div class="flex items-center gap-1.5 flex-wrap">
-            <span class="inline-flex items-center gap-1 text-[10px] sm:text-[11px] font-extrabold uppercase tracking-wider bg-white/10 text-red-200 px-1.5 sm:px-2 py-0.5 rounded-md border border-white/10">
-              <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>
-              Khoa Răng Hàm Mặt
-            </span>
-            <span class="text-[11px] text-slate-300 font-medium hidden sm:inline">• Cơ sở chính</span>
+  <!-- ==================== CUM HEADER & CHUYỂN TAB CỐ ĐỊNH LIỀN MẠCH ==================== -->
+  <div class="sticky top-0 z-40 shadow-md">
+    <header class="bg-gradient-to-r from-[#0F1A2E] via-[#1B2A4A] to-[#0F1A2E] text-white border-b-2 border-vlu-red">
+      <div class="max-w-4xl mx-auto px-3 sm:px-4 py-2.5 sm:py-3 flex items-center justify-between gap-3">
+        
+        <!-- Logo & Tiêu đề -->
+        <div class="flex items-center gap-2.5 sm:gap-3.5 min-w-0">
+          <div class="w-9 h-9 sm:w-11 sm:h-11 rounded-xl bg-gradient-to-br from-[#E01A39] via-vlu-red to-[#9B0A20] flex items-center justify-center font-bold shadow-md shadow-red-950/40 border border-white/20 flex-shrink-0">
+            <svg class="w-5 h-5 sm:w-6 sm:h-6 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 2C8.5 2 6 4.5 6 8c0 4 2 8 3.5 11.5.5 1 1.5 2.5 2.5 2.5s2-1.5 2.5-2.5C16 16 18 12 18 8c0-3.5-2.5-6-6-6Z"/>
+              <path d="M9 8c.5-1.5 1.5-2 3-2s2.5.5 3 2"/>
+            </svg>
           </div>
 
-          <!-- Tiêu đề chính không bị cắt ngắn trên mobile -->
-          <h1 class="text-[13px] sm:text-lg md:text-xl font-bold sm:font-black text-white tracking-tight leading-snug mt-0.5">
-            Đường tới khoa Răng Hàm Mặt VLU
-          </h1>
+          <div class="min-w-0">
+            <div class="flex items-center gap-1.5 flex-wrap">
+              <span class="inline-flex items-center gap-1 text-[10px] sm:text-[11px] font-extrabold uppercase tracking-wider bg-white/10 text-red-100 px-2 py-0.5 rounded-md border border-white/15">
+                <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>
+                Khoa Răng Hàm Mặt
+              </span>
+              <span class="text-[11px] text-slate-300 font-medium hidden sm:inline">• Lầu 12 – Tòa G (Cơ sở chính)</span>
+            </div>
+
+            <h1 class="text-sm sm:text-lg md:text-xl font-extrabold text-white tracking-tight leading-snug mt-0.5">
+              Đường tới Khoa Răng Hàm Mặt VLU
+            </h1>
+          </div>
         </div>
-      </div>
 
-      <!-- Nút Gọi Hotline nhanh -->
-      <a href="tel:02871099294" class="group inline-flex items-center gap-1.5 sm:gap-2 bg-gradient-to-r from-vlu-red to-red-600 hover:from-red-600 hover:to-vlu-redDark active:scale-95 text-white px-2.5 sm:px-3.5 py-1.5 sm:py-2 rounded-xl font-bold shadow-md shadow-red-950/40 border border-red-400/30 transition-all flex-shrink-0" title="Gọi Hotline hỗ trợ">
-        <svg class="w-4 h-4 text-white group-hover:rotate-12 transition-transform" fill="currentColor" viewBox="0 0 24 24">
-          <path d="M6.62 10.79a15.053 15.053 0 006.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/>
-        </svg>
-        <div class="flex flex-col text-left leading-none hidden sm:flex">
-          <span class="text-[9px] text-red-200 uppercase font-semibold tracking-wider">Hotline hỗ trợ</span>
-          <span class="text-xs sm:text-sm font-extrabold tracking-wide mt-0.5">028 7109 9294</span>
-        </div>
-        <span class="sm:hidden text-xs font-bold">Hotline</span>
-      </a>
-
-    </div>
-  </header>
-
-  <!-- ==================== BỘ CHUYỂN ĐỔI 2 TAB PHƯƠNG TIỆN ==================== -->
-  <section class="sticky top-[52px] sm:top-[65px] z-30 bg-white/95 backdrop-blur-md shadow-sm border-b border-slate-200 py-1.5 sm:py-2 px-2.5 sm:px-4">
-    <div class="max-w-4xl mx-auto">
-      <div role="tablist" aria-label="Chọn phương tiện di chuyển" class="grid grid-cols-2 gap-1.5 sm:gap-2 p-1 bg-slate-100 rounded-xl sm:rounded-2xl border border-slate-200 select-none">
-        
-        <!-- Tab 1: Grab / Taxi (Khuyên dùng - Mặc định) -->
-        <button id="tabGrab" type="button" role="tab" aria-selected="true" aria-controls="routeGuideSection" onclick="switchTab('grab', true)" class="tab-btn flex items-center justify-center py-2 sm:py-2.5 px-3 rounded-lg sm:rounded-xl font-bold text-xs sm:text-base transition-all duration-200 active:scale-95 bg-vlu-red text-white shadow-md border border-red-500">
-          <span>Grab / Taxi</span>
-        </button>
-
-        <!-- Tab 2: Xe máy & Xe ô tô (Gửi Hầm B3) -->
-        <button id="tabVehicle" type="button" role="tab" aria-selected="false" aria-controls="routeGuideSection" onclick="switchTab('vehicle', true)" class="tab-btn flex items-center justify-center py-2 sm:py-2.5 px-3 rounded-lg sm:rounded-xl font-bold text-xs sm:text-base transition-all duration-200 active:scale-95 text-slate-700 hover:bg-slate-200/70">
-          <span>Xe máy / Ô tô</span>
-        </button>
+        <!-- Nút Gọi Hotline nhanh -->
+        <a href="tel:02871099294" class="group inline-flex items-center gap-1.5 sm:gap-2 bg-vlu-red hover:bg-vlu-redDark active:scale-95 text-white px-3 sm:px-3.5 py-2 rounded-xl font-bold shadow-md shadow-red-950/30 border border-white/15 transition-all flex-shrink-0 select-none" title="Gọi Hotline hỗ trợ">
+          <svg class="w-4 h-4 text-white group-hover:rotate-12 transition-transform" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M6.62 10.79a15.053 15.053 0 006.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/>
+          </svg>
+          <div class="flex flex-col text-left leading-none hidden sm:flex">
+            <span class="text-[9px] text-red-100 uppercase font-semibold tracking-wider">Hotline hỗ trợ</span>
+            <span class="text-xs sm:text-sm font-extrabold tracking-wide mt-0.5">028 7109 9294</span>
+          </div>
+          <span class="sm:hidden text-xs font-bold">Hotline</span>
+        </a>
 
       </div>
+    </header>
+
+    <!-- Bộ chuyển đổi 2 Tab phương tiện liền khối không hở khe -->
+    <div class="bg-white/95 backdrop-blur-md border-b border-slate-200/90 py-2 px-3 sm:px-4">
+      <div class="max-w-4xl mx-auto">
+        <div role="tablist" aria-label="Chọn phương tiện di chuyển" class="grid grid-cols-2 gap-1.5 p-1 bg-slate-100/90 rounded-xl border border-slate-200/90 select-none">
+          
+          <button id="tabGrab" type="button" role="tab" aria-selected="true" aria-controls="routeGuideSection" onclick="switchTab('grab', true)" class="tab-btn flex items-center justify-center py-2 sm:py-2.5 px-3 rounded-lg font-bold text-xs sm:text-sm md:text-base transition-all duration-200 active:scale-[0.98] bg-vlu-red text-white shadow-sm">
+            <span>Grab / Taxi</span>
+          </button>
+
+          <button id="tabVehicle" type="button" role="tab" aria-selected="false" aria-controls="routeGuideSection" onclick="switchTab('vehicle', true)" class="tab-btn flex items-center justify-center py-2 sm:py-2.5 px-3 rounded-lg font-bold text-xs sm:text-sm md:text-base transition-all duration-200 active:scale-[0.98] text-slate-600 hover:text-slate-900 hover:bg-white/70">
+            <span>Xe máy / Ô tô</span>
+          </button>
+
+        </div>
+      </div>
     </div>
-  </section>
+  </div>
 
   <!-- ==================== MAIN CONTENT ==================== -->
-  <main class="flex-1 max-w-4xl w-full mx-auto px-3 sm:px-4 py-3 flex flex-col gap-3">
+  <main class="flex-1 max-w-4xl w-full mx-auto px-3 sm:px-4 py-3.5 sm:py-5 flex flex-col gap-4">
 
     <!-- KHUNG BẢN ĐỒ VECTOR SVG NGUYÊN BẢN (PURE VECTOR MAP) -->
     <div id="mapCard" class="relative bg-white rounded-2xl shadow-md border border-slate-200 overflow-hidden flex flex-col transition-all duration-300">
@@ -737,9 +734,9 @@ if (typeof window !== 'undefined') {
                 fill="none" stroke="#F1F5F9" stroke-width="30" stroke-linecap="round" />
 
           <!-- Lối nhánh thông giữa Tòa F và D kết nối xuống Lối đi nội bộ -->
-          <path d="M 651 455 L 651 545" 
+          <path d="M 655 455 L 655 545" 
                 fill="none" stroke="#F1F5F9" stroke-width="26" stroke-linecap="round" />
-          <path d="M 651 455 L 651 545" 
+          <path d="M 655 455 L 655 545" 
                 fill="none" stroke="#CBD5E1" stroke-width="1.5" />
 
           <!-- Mũi tên phân luồng LỐI ĐI CHUNG (Căn chuẩn 100% chính giữa lòng đường trắng) -->
@@ -753,11 +750,11 @@ if (typeof window !== 'undefined') {
           <path d="M 460 120 Q 440 130 385 180 Q 330 220 250 230" fill="none" stroke="#1D4ED8" stroke-width="2" stroke-dasharray="12 10" marker-end="url(#arrowBlue)" />
 
           <!-- Mũi tên hướng ra đường Lương Ngọc Quyến: Chạy thẳng tim đường nhánh Đông -->
-          <line x1="775" y1="510" x2="790" y2="560" stroke="#1D4ED8" stroke-width="2" marker-end="url(#arrowBlue)" />
+          <line x1="776" y1="495" x2="788" y2="552" stroke="#1D4ED8" stroke-width="2" marker-end="url(#arrowBlue)" />
 
-          <!-- Chữ HƯỚNG ĐƯỜNG LƯƠNG NGỌC QUYẾN (Nằm gọn hoàn toàn bên trong canvas, dọc theo mép đường ra) -->
-          <g transform="translate(798, 485) rotate(75)">
-            <text x="0" y="0" fill="#475569" font-size="10" font-weight="700">HƯỚNG ĐƯỜNG LƯƠNG NGỌC QUYẾN ➔</text>
+          <!-- Chữ HƯỚNG ĐƯỜNG LƯƠNG NGỌC QUYẾN (Nằm gọn bên mép ngoài đường nhánh Đông, cách xa thẻ Cổng Sau) -->
+          <g transform="translate(803, 345) rotate(89)">
+            <text x="0" y="0" fill="#475569" font-size="9.5" font-weight="700" letter-spacing="0.3">HƯỚNG ĐƯỜNG LƯƠNG NGỌC QUYẾN ➔</text>
           </g>
 
           <!-- LỐI ĐI NỘI BỘ VĂN LANG (Màu cam) -->
@@ -784,16 +781,14 @@ if (typeof window !== 'undefined') {
             <rect x="198" y="227" width="34" height="14" rx="2" fill="url(#barrierPattern)" stroke="#1E293B" stroke-width="1.5" transform="rotate(-15 215 235)" />
             <rect x="730" y="531" width="12" height="28" rx="2" fill="url(#barrierPattern)" stroke="#1E293B" stroke-width="1.5" />
 
-            <!-- Đường nét đứt màu đỏ và Mũi tên chỉ hướng LỐI ĐI NỘI BỘ (Được giảm bớt tối đa) -->
-            <line x1="215" y1="280" x2="215" y2="350" stroke="#DC2626" stroke-width="2" marker-end="url(#arrowRed)" />
-            <line x1="130" y1="545" x2="190" y2="545" stroke="#DC2626" stroke-width="2" marker-end="url(#arrowRed)" />
-            <line x1="280" y1="545" x2="380" y2="545" stroke="#DC2626" stroke-width="2" stroke-dasharray="12 10" marker-end="url(#arrowRed)" />
-            <line x1="565" y1="625" x2="565" y2="570" stroke="#DC2626" stroke-width="2" marker-end="url(#arrowRed)" />
-            <line x1="680" y1="545" x2="720" y2="545" stroke="#DC2626" stroke-width="2" marker-end="url(#arrowRed)" />
+            <!-- Đường nét đứt màu đỏ và Mũi tên chỉ hướng LỐI ĐI NỘI BỘ (Tách thoáng, không đè chữ hay trùng mũi tên) -->
+            <line x1="215" y1="268" x2="215" y2="322" stroke="#DC2626" stroke-width="2" marker-end="url(#arrowRed)" />
+            <line x1="132" y1="545" x2="188" y2="545" stroke="#DC2626" stroke-width="2" marker-end="url(#arrowRed)" />
+            <line x1="255" y1="545" x2="322" y2="545" stroke="#DC2626" stroke-width="2" stroke-dasharray="10 8" marker-end="url(#arrowRed)" />
 
-            <!-- Dòng chữ LỐI ĐI NỘI BỘ VĂN LANG -->
-            <text x="390" y="549" fill="#FFFFFF" font-size="11.5" font-weight="900" letter-spacing="2">LỐI ĐI NỘI BỘ VĂN LANG</text>
-            <text x="210" y="440" fill="#FFFFFF" font-size="10.5" font-weight="900" letter-spacing="1.5" transform="rotate(-90 210 440)">LỐI ĐI NỘI BỘ VĂN LANG</text>
+            <!-- Dòng chữ LỐI ĐI NỘI BỘ VĂN LANG (Căn gọn giữa đoạn trống x=335..535, không chạm lộ trình xanh x=565) -->
+            <text x="436" y="549" fill="#FFFFFF" font-size="10.5" font-weight="900" letter-spacing="1.2" text-anchor="middle">LỐI ĐI NỘI BỘ VĂN LANG</text>
+            <text x="219" y="438" fill="#FFFFFF" font-size="10" font-weight="900" letter-spacing="1.2" text-anchor="middle" transform="rotate(-90 219 438)">LỐI ĐI NỘI BỘ VĂN LANG</text>
           </g>
 
           <!-- 4. CÁC KHỐI TÒA NHÀ & TIỆN ÍCH -->
@@ -926,8 +921,8 @@ if (typeof window !== 'undefined') {
 
           <!-- LỐI VÀO HẦM XE ngay đầu trên Tòa I (Cong từ đường trắng vào hầm Tòa I) -->
           <g class="interactive-element" onclick="openLandmarkModal('ham-toa-i')" transform="translate(255, 235)">
-            <path d="M 22 2 Q 18 16 16 30" fill="none" stroke="#DC2626" stroke-width="2.5" marker-end="url(#arrowRed)" />
-            <text x="32" y="18" fill="#DC2626" font-size="9.5" font-weight="800">LỐI VÀO HẦM XE</text>
+            <path d="M 22 2 Q 18 16 16 28" fill="none" stroke="#DC2626" stroke-width="2.3" marker-end="url(#arrowRed)" />
+            <text x="28" y="13" fill="#DC2626" font-size="8.8" font-weight="800">LỐI VÀO HẦM XE</text>
           </g>
 
           <!-- HÀNG 2: SÂN THỂ THAO - HỒ BƠI - TÒA G - TÒA F - TÒA D -->
@@ -974,130 +969,124 @@ if (typeof window !== 'undefined') {
 
           <!-- TÒA F (Khối xanh lá mô phỏng gờ đỉnh tầng kỹ thuật) -->
           <g id="node-toa-f" class="interactive-element" onclick="openLandmarkModal('toa-f')">
-            <path d="M 580 481 
-                     Q 580 485 584 485 
-                     L 590 485 
-                     L 592 482 
-                     L 622 482 
-                     L 624 485 
-                     L 630 485 
-                     Q 634 485 634 481 
-                     L 634 428 
-                     Q 634 424 630 424 
-                     L 622 424 
-                     Q 619 424 619 421 
-                     L 619 418 
-                     Q 619 415 615 415 
-                     L 599 415 
-                     Q 595 415 595 418 
-                     L 595 421 
-                     Q 595 424 592 424 
-                     L 584 424 
-                     Q 580 424 580 428 Z" 
+            <path d="M 578 481 
+                     Q 578 485 582 485 
+                     L 588 485 
+                     L 590 482 
+                     L 618 482 
+                     L 620 485 
+                     L 626 485 
+                     Q 630 485 630 481 
+                     L 630 428 
+                     Q 630 424 626 424 
+                     L 618 424 
+                     Q 615 424 615 421 
+                     L 615 418 
+                     Q 615 415 611 415 
+                     L 597 415 
+                     Q 593 415 593 418 
+                     L 593 421 
+                     Q 593 424 590 424 
+                     L 582 424 
+                     Q 578 424 578 428 Z" 
                   fill="#138A4B" filter="url(#buildingShadow)" />
-            <text x="607" y="456" fill="#FFFFFF" font-size="15" font-weight="800" text-anchor="middle">TOÀ F</text>
+            <text x="604" y="456" fill="#FFFFFF" font-size="15" font-weight="800" text-anchor="middle">TOÀ F</text>
           </g>
 
-          <!-- LỐI LÊN HẦM XE GIỮA TÒA F VÀ D (Khoảng hở rộng rãi 34px, chữ nằm gọn gàng bên trong không bị che) -->
+          <!-- LỐI LÊN HẦM XE GIỮA TÒA F (x=630) VÀ TÒA D (x=680): Khoảng hở 50px rộng thoáng, chữ không chạm tường -->
           <g class="interactive-element" onclick="openLandmarkModal('toa-d')">
-            <path d="M 651 470 L 651 525 Q 651 545 676 545 L 695 545" 
+            <path d="M 655 466 L 655 525 Q 655 545 678 545 L 714 545" 
                   fill="none" stroke="#DC2626" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arrowRed)" />
-            <text x="651" y="444" fill="#DC2626" font-size="9" font-weight="800" text-anchor="middle">LỐI LÊN</text>
-            <text x="651" y="455" fill="#DC2626" font-size="9" font-weight="800" text-anchor="middle">HẦM XE</text>
+            <text x="655" y="442" fill="#DC2626" font-size="8" font-weight="800" text-anchor="middle">LỐI LÊN</text>
+            <text x="655" y="453" fill="#DC2626" font-size="8" font-weight="800" text-anchor="middle">HẦM XE</text>
           </g>
 
-          <!-- TÒA D (Khối vàng cam với kiến trúc cong uốn lượn đặc trưng - cách xa đường đi 30px) -->
+          <!-- TÒA D (Khối vàng cam với kiến trúc cong uốn lượn đặc trưng) -->
           <g id="node-toa-d" class="interactive-element" onclick="openLandmarkModal('toa-d')">
-            <path d="M 668 481 
-                     Q 668 485 672 485 
-                     L 718 485 
-                     Q 720 485 720 482 
-                     L 720 473 
-                     Q 721 471 724 471 
-                     A 18 18 0 0 0 724 435 
-                     Q 721 435 721 433 
-                     L 721 429 
-                     L 711 419 
-                     L 672 419 
-                     Q 668 419 668 423 Z" 
+            <path d="M 680 481 
+                     Q 680 485 684 485 
+                     L 730 485 
+                     Q 732 485 732 482 
+                     L 732 473 
+                     Q 733 471 736 471 
+                     A 18 18 0 0 0 736 435 
+                     Q 733 435 733 433 
+                     L 733 429 
+                     L 723 419 
+                     L 684 419 
+                     Q 680 419 680 423 Z" 
                   fill="#F5B838" filter="url(#buildingShadow)" />
-            <text x="696" y="456" fill="#FFFFFF" font-size="15" font-weight="800" text-anchor="middle">TOÀ D</text>
+            <text x="708" y="456" fill="#FFFFFF" font-size="15" font-weight="800" text-anchor="middle">TOÀ D</text>
           </g>
 
           <!-- 5. 3 CỔNG RA VÀO (Đặt đúng vị trí ngoài rìa bản đồ, chữ KHÔNG che đường đi) -->
 
           <!-- 5. 3 CỔNG RA VÀO (Nút bấm lớn trực quan, dễ chạm, có ghim vị trí & hiệu ứng tương tác) -->
 
-          <!-- CỔNG CHÍNH ĐẶNG THÙY TRÂM (Phía Bắc khuôn viên) -->
+          <!-- CỔNG CHÍNH ĐẶNG THÙY TRÂM (Phía Bắc khuôn viên - mũi tên chỉ sang phải vào đúng trục Cổng Chính x=500) -->
           <g id="node-cong-chinh" class="interactive-element" onclick="openLandmarkModal('cong-chinh')">
-            <!-- Nền nút bấm thẻ Cổng Chính bo tròn viền đỏ sang trọng, dễ chạm -->
-            <rect x="185" y="8" width="290" height="44" rx="10" fill="#FFFFFF" fill-opacity="0.98" stroke="#DC2626" stroke-width="1.8" filter="url(#buildingShadow)" />
-            <!-- Nút Pin vị trí màu đỏ nổi bật -->
-            <g transform="translate(208, 30)">
-              <circle cx="0" cy="0" r="16" fill="#DC2626" fill-opacity="0.15" />
+            <rect x="182" y="8" width="292" height="46" rx="11" fill="#FFFFFF" fill-opacity="0.98" stroke="#DC2626" stroke-width="1.8" filter="url(#buildingShadow)" />
+            <g transform="translate(206, 31)">
+              <circle cx="0" cy="0" r="15.5" fill="#DC2626" fill-opacity="0.14" />
               <circle cx="0" cy="0" r="11" fill="#DC2626" stroke="#FFFFFF" stroke-width="2" filter="url(#buildingShadow)" />
               <text x="0" y="4" font-size="11" text-anchor="middle">📍</text>
             </g>
-            <!-- Tên cổng & Địa chỉ -->
-            <text x="228" y="24" fill="#DC2626" font-size="12" font-weight="900">CỔNG CHÍNH ĐẶNG THÙY TRÂM</text>
-            <text x="228" y="39" fill="#64748B" font-size="10" font-weight="600">69/68 Đặng Thùy Trâm, P. Bình Lợi Trung</text>
-            <!-- Mũi tên chỉ dẫn bấm xem -->
-            <text x="462" y="34" fill="#DC2626" font-size="13" font-weight="900" text-anchor="end">➔</text>
+            <text x="227" y="25" fill="#DC2626" font-size="11.5" font-weight="900">CỔNG CHÍNH ĐẶNG THÙY TRÂM</text>
+            <text x="227" y="40" fill="#64748B" font-size="9.8" font-weight="600">69/68 Đặng Thùy Trâm, P. Bình Lợi Trung</text>
+            <!-- Mũi tên chỉ đúng hướng sang phải vào Cổng Chính (x=500) -->
+            <path d="M 454 31 L 466 31 M 461 26 L 466 31 L 461 36" fill="none" stroke="#DC2626" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+            <line x1="474" y1="31" x2="492" y2="31" stroke="#DC2626" stroke-width="2" stroke-dasharray="3 2" marker-end="url(#arrowRed)" />
           </g>
 
-          <!-- CỔNG SAU DƯƠNG QUẢNG HÀM (Phía Nam khuôn viên) -->
+          <!-- CỔNG SAU DƯƠNG QUẢNG HÀM (Phía Nam khuôn viên - mũi tên chỉ sang TRÁI vào đúng vị trí Cổng Sau x=565) -->
           <g id="node-cong-sau" class="interactive-element" onclick="openLandmarkModal('cong-sau')">
-            <!-- Nền nút bấm thẻ Cổng Sau bo tròn viền đỏ sang trọng, dễ chạm -->
-            <rect x="595" y="570" width="290" height="44" rx="10" fill="#FFFFFF" fill-opacity="0.98" stroke="#DC2626" stroke-width="1.8" filter="url(#buildingShadow)" />
-            <!-- Nút Pin vị trí màu đỏ nổi bật -->
-            <g transform="translate(618, 592)">
-              <circle cx="0" cy="0" r="16" fill="#DC2626" fill-opacity="0.15" />
-              <circle cx="0" cy="0" r="11" fill="#DC2626" stroke="#FFFFFF" stroke-width="2" filter="url(#buildingShadow)" />
-              <text x="0" y="4" font-size="11" text-anchor="middle">📍</text>
+            <!-- Đường nối mũi tên chỉ thẳng từ thẻ sang trái vào đúng Cổng Sau (x=565) -->
+            <line x1="600" y1="603" x2="581" y2="603" stroke="#DC2626" stroke-width="2.2" stroke-dasharray="3 2" marker-end="url(#arrowRed)" />
+            <rect x="600" y="580" width="274" height="46" rx="11" fill="#FFFFFF" fill-opacity="0.98" stroke="#DC2626" stroke-width="1.8" filter="url(#buildingShadow)" />
+            <!-- Mũi tên nội bộ bên trái chỉ đúng về hướng Cổng Sau -->
+            <path d="M 622 603 L 610 603 M 615 598 L 610 603 L 615 608" fill="none" stroke="#DC2626" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+            <g transform="translate(642, 603)">
+              <circle cx="0" cy="0" r="15" fill="#DC2626" fill-opacity="0.14" />
+              <circle cx="0" cy="0" r="10.5" fill="#DC2626" stroke="#FFFFFF" stroke-width="2" filter="url(#buildingShadow)" />
+              <text x="0" y="3.8" font-size="10.5" text-anchor="middle">📍</text>
             </g>
-            <!-- Tên cổng & Địa chỉ -->
-            <text x="638" y="586" fill="#DC2626" font-size="12" font-weight="900">CỔNG SAU DƯƠNG QUẢNG HÀM</text>
-            <text x="638" y="601" fill="#64748B" font-size="10" font-weight="600">80/68 Dương Quảng Hàm, P. An Nhơn</text>
-            <!-- Mũi tên chỉ dẫn bấm xem -->
-            <text x="872" y="596" fill="#DC2626" font-size="13" font-weight="900" text-anchor="end">➔</text>
+            <text x="662" y="598" fill="#DC2626" font-size="11.5" font-weight="900">CỔNG SAU DƯƠNG QUẢNG HÀM</text>
+            <text x="662" y="613" fill="#64748B" font-size="9.8" font-weight="600">80/68 Dương Quảng Hàm, P. An Nhơn</text>
           </g>
 
-          <!-- CỔNG SAU PHỤ DƯƠNG QUẢNG HÀM (Hẻm 566 Nguyễn Thái Sơn) - Khối tĩnh không thể click -->
+          <!-- CỔNG SAU PHỤ DƯƠNG QUẢNG HÀM (Hẻm 566 Nguyễn Thái Sơn) - Đặt dưới trục đường cam, không đè đường -->
           <g id="node-cong-phu" class="select-none pointer-events-none">
-            <!-- Nền thẻ Cổng Phụ tĩnh -->
-            <rect x="10" y="540" width="220" height="68" rx="10" fill="#F8FAFC" fill-opacity="0.96" stroke="#CBD5E1" stroke-width="1.2" filter="url(#buildingShadow)" />
-            <!-- Nút Pin vị trí màu xám ghi trung tính -->
-            <g transform="translate(30, 564)">
-              <circle cx="0" cy="0" r="15" fill="#64748B" fill-opacity="0.12" />
-              <circle cx="0" cy="0" r="10.5" fill="#64748B" stroke="#FFFFFF" stroke-width="2" filter="url(#buildingShadow)" />
-              <text x="0" y="3.5" font-size="10" text-anchor="middle">📍</text>
+            <rect x="12" y="566" width="232" height="64" rx="10" fill="#F8FAFC" fill-opacity="0.97" stroke="#CBD5E1" stroke-width="1.2" filter="url(#buildingShadow)" />
+            <g transform="translate(32, 589)">
+              <circle cx="0" cy="0" r="14" fill="#64748B" fill-opacity="0.12" />
+              <circle cx="0" cy="0" r="10" fill="#64748B" stroke="#FFFFFF" stroke-width="2" filter="url(#buildingShadow)" />
+              <text x="0" y="3.5" font-size="9.5" text-anchor="middle">📍</text>
             </g>
-            <!-- Tên cổng & Địa chỉ -->
-            <text x="48" y="559" fill="#334155" font-size="11.5" font-weight="800">CỔNG SAU PHỤ (HẺM 566)</text>
-            <text x="48" y="574" fill="#64748B" font-size="10" font-weight="600">566 Nguyễn Thái Sơn, P. An Nhơn</text>
-            <text x="18" y="596" fill="#D97706" font-size="9.5" font-weight="700">⏱ Mở Thứ 2 - Thứ 7 (Đóng lúc 19h)</text>
+            <text x="50" y="585" fill="#334155" font-size="11" font-weight="800">CỔNG SAU PHỤ (HẺM 566)</text>
+            <text x="50" y="600" fill="#64748B" font-size="9.6" font-weight="600">566 Nguyễn Thái Sơn, P. An Nhơn</text>
+            <text x="20" y="619" fill="#D97706" font-size="9.2" font-weight="700">⏱ Mở Thứ 2 – Thứ 7 (Đóng lúc 19h)</text>
           </g>
 
-          <!-- 6. BẢNG CHÚ THÍCH (ĐẶT Ở GÓC TRÊN BÊN PHẢI x=795, y=65 - HOÀN TOÀN KHÔNG CHE MAP) -->
-          <g transform="translate(795, 65)" class="select-none">
-            <rect x="0" y="0" width="195" height="122" rx="10" fill="#FFFFFF" fill-opacity="0.96" stroke="#CBD5E1" stroke-width="1.2" filter="url(#buildingShadow)" />
-            <text x="97.5" y="20" fill="#1E293B" font-size="11" font-weight="900" text-anchor="middle">CHÚ THÍCH</text>
+          <!-- 6. BẢNG CHÚ THÍCH (RỘNG THOÁNG 214px, CHỮ NẰM GỌN 100% TRONG KHUNG) -->
+          <g transform="translate(774, 56)" class="select-none">
+            <rect x="0" y="0" width="214" height="124" rx="11" fill="#FFFFFF" fill-opacity="0.97" stroke="#CBD5E1" stroke-width="1.2" filter="url(#buildingShadow)" />
+            <text x="107" y="21" fill="#1E293B" font-size="11" font-weight="900" text-anchor="middle" letter-spacing="0.5">CHÚ THÍCH</text>
 
-            <line x1="16" y1="38" x2="52" y2="38" stroke="#1D4ED8" stroke-width="2.5" stroke-dasharray="6 4" marker-end="url(#arrowBlue)" />
-            <text x="62" y="42" fill="#334155" font-size="10.5" font-weight="700">LỐI ĐI CHUNG</text>
+            <line x1="16" y1="39" x2="52" y2="39" stroke="#1D4ED8" stroke-width="2.5" stroke-dasharray="6 4" marker-end="url(#arrowBlue)" />
+            <text x="62" y="43" fill="#334155" font-size="10" font-weight="700">LỐI ĐI CHUNG</text>
 
-            <line x1="16" y1="60" x2="52" y2="60" stroke="#DC2626" stroke-width="2.5" stroke-dasharray="6 4" marker-end="url(#arrowRed)" />
-            <text x="62" y="64" fill="#334155" font-size="10.5" font-weight="700">LỐI ĐI NỘI BỘ</text>
+            <line x1="16" y1="61" x2="52" y2="61" stroke="#DC2626" stroke-width="2.5" stroke-dasharray="6 4" marker-end="url(#arrowRed)" />
+            <text x="62" y="65" fill="#334155" font-size="10" font-weight="700">LỐI ĐI NỘI BỘ</text>
 
-            <line x1="16" y1="82" x2="52" y2="82" stroke="#16A34A" stroke-width="2.5" stroke-dasharray="6 4" marker-end="url(#arrowRouteWalk)" />
-            <text x="62" y="86" fill="#16A34A" font-size="10.5" font-weight="800">LỘ TRÌNH CỦA BẠN</text>
+            <line x1="16" y1="83" x2="52" y2="83" stroke="#16A34A" stroke-width="2.5" stroke-dasharray="6 4" marker-end="url(#arrowRouteWalk)" />
+            <text x="62" y="87" fill="#16A34A" font-size="10" font-weight="800">LỘ TRÌNH CỦA BẠN</text>
 
-            <!-- Gạch phân cách & Hướng dẫn bấm khối -->
-            <line x1="14" y1="97" x2="181" y2="97" stroke="#E2E8F0" stroke-width="1" />
-            <g transform="translate(16, 111)">
-              <circle cx="6" cy="-2.5" r="7.5" fill="#DC2626" fill-opacity="0.12" />
-              <text x="6" y="0.5" font-size="9" text-anchor="middle">👆</text>
-              <text x="18" y="1" fill="#DC2626" font-size="10" font-weight="900">BẤM KHỐI: XEM ẢNH & TIỆN ÍCH</text>
+            <!-- Gạch phân cách & Hướng dẫn bấm khối nằm gọn trong khung -->
+            <line x1="14" y1="98" x2="200" y2="98" stroke="#E2E8F0" stroke-width="1" />
+            <g transform="translate(14, 112)">
+              <circle cx="7" cy="-3" r="7.5" fill="#DC2626" fill-opacity="0.12" />
+              <text x="7" y="0.5" font-size="8.8" text-anchor="middle">👆</text>
+              <text x="19" y="0.5" fill="#DC2626" font-size="9" font-weight="900">BẤM KHỐI: XEM ẢNH &amp; TIỆN ÍCH</text>
             </g>
           </g>
 
@@ -1125,9 +1114,9 @@ if (typeof window !== 'undefined') {
                      L 475 418" 
                   fill="none" stroke="#16A34A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" class="route-walk" marker-end="url(#arrowRouteWalk)" />
 
-            <g transform="translate(490, 335)">
-              <rect x="-50" y="-11" width="100" height="22" rx="11" fill="#16A34A" stroke="#FFFFFF" stroke-width="1.2" filter="url(#buildingShadow)"/>
-              <text x="0" y="4" fill="#FFFFFF" font-size="10" font-weight="800" text-anchor="middle">🚶 Đi bộ qua Tòa G</text>
+            <g transform="translate(415, 342)">
+              <rect x="-56" y="-11" width="112" height="22" rx="11" fill="#16A34A" stroke="#FFFFFF" stroke-width="1.5" filter="url(#buildingShadow)"/>
+              <text x="0" y="3.8" fill="#FFFFFF" font-size="9.5" font-weight="800" text-anchor="middle">🚶 Đi bộ qua Tòa G</text>
             </g>
           </g>
 
@@ -1140,19 +1129,24 @@ if (typeof window !== 'undefined') {
             </g>
 
             <!-- Tuyến đi bộ từ Cổng Sau rẽ thẳng vào sảnh Tòa G (đi bộ 50m) -->
-            <path d="M 565 615 
+            <path d="M 565 603 
                      L 565 545 
                      L 565 486 
                      L 520 486" 
                   fill="none" stroke="#16A34A" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" class="route-walk" marker-end="url(#arrowRouteWalk)" />
 
-            <g transform="translate(540, 515)">
-              <rect x="-42" y="-11" width="84" height="22" rx="11" fill="#16A34A" stroke="#FFFFFF" stroke-width="1.2" filter="url(#buildingShadow)"/>
-              <text x="0" y="4" fill="#FFFFFF" font-size="10" font-weight="800" text-anchor="middle">🚶 Đi bộ 50m</text>
+            <g transform="translate(506, 511)">
+              <rect x="-45" y="-11" width="90" height="22" rx="11" fill="#16A34A" stroke="#FFFFFF" stroke-width="1.5" filter="url(#buildingShadow)"/>
+              <text x="0" y="3.8" fill="#FFFFFF" font-size="9.5" font-weight="800" text-anchor="middle">🚶 Đi bộ 50m</text>
             </g>
           </g>
 
         </svg>
+
+        <!-- Nhãn phiên bản nhỏ gọn ở góc dưới bên phải bản đồ -->
+        <span class="pointer-events-none absolute bottom-2 right-2.5 px-2 py-0.5 rounded-md bg-white/85 backdrop-blur-sm border border-slate-200/80 text-[10px] font-semibold text-slate-400 tracking-wide shadow-sm select-none">
+          v2.4
+        </span>
 
       </div>
     </div>
@@ -1169,12 +1163,12 @@ if (typeof window !== 'undefined') {
       </div>
 
       <!-- Khung sao chép nhanh địa chỉ đặt xe / dẫn đường -->
-      <div class="mb-4 p-3 rounded-xl bg-slate-50 border border-slate-200/90 flex flex-col sm:flex-row sm:items-center justify-between gap-2.5">
+      <div class="mb-4 p-3.5 rounded-xl bg-slate-50/90 border border-slate-200 border-l-4 border-l-vlu-red flex flex-col sm:flex-row sm:items-center justify-between gap-3">
         <div class="min-w-0">
           <div id="routeAddressLabel" class="text-[11px] font-bold uppercase tracking-wider text-slate-500">Địa chỉ đặt Grab / Taxi (Cổng Sau):</div>
-          <div id="routeAddressText" class="text-sm sm:text-base font-bold text-vlu-navy mt-0.5 break-words">80/68 Dương Quảng Hàm, Phường An Nhơn, Q. Gò Vấp, TP.HCM</div>
+          <div id="routeAddressText" class="text-sm sm:text-base font-extrabold text-vlu-navy mt-0.5 break-words">80/68 Dương Quảng Hàm, Phường An Nhơn, Q. Gò Vấp, TP.HCM</div>
         </div>
-        <button id="btnCopyAddress" type="button" onclick="copyRouteAddress()" class="inline-flex items-center justify-center gap-1.5 px-3.5 py-2 rounded-lg bg-white hover:bg-slate-100 active:scale-95 text-vlu-navy border border-slate-300 font-bold text-xs sm:text-sm shadow-sm transition-all flex-shrink-0 select-none">
+        <button id="btnCopyAddress" type="button" onclick="copyRouteAddress()" class="inline-flex items-center justify-center gap-1.5 px-3.5 py-2 rounded-lg bg-white hover:bg-red-50 hover:border-red-200 active:scale-95 text-vlu-navy border border-slate-300 font-bold text-xs sm:text-sm shadow-sm transition-all flex-shrink-0 select-none">
           <svg id="copyAddressIcon" class="w-4 h-4 text-vlu-red flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"/>
           </svg>
@@ -1183,7 +1177,7 @@ if (typeof window !== 'undefined') {
       </div>
 
       <!-- Các bước cụ thể (Step by Step Timeline) -->
-      <div class="flex flex-col gap-3 mb-5" id="stepList"></div>
+      <div class="flex flex-col gap-2.5 mb-5" id="stepList"></div>
 
       <!-- Cụm nút mở Google Maps & Chia sẻ lộ trình -->
       <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-2.5">
@@ -1205,36 +1199,54 @@ if (typeof window !== 'undefined') {
     </section>
 
     <!-- ==================== CÁC VỊ TRÍ TRỌNG YẾU ==================== -->
-    <section class="bg-white rounded-2xl shadow-md border border-slate-200 p-4">
-      <h3 class="font-bold text-slate-800 text-base mb-3 flex items-center gap-2">
-        <span>📍</span>
-        <span>Các Vị Trí Trọng Yếu</span>
-      </h3>
+    <section class="bg-white rounded-2xl shadow-sm border border-slate-200/90 p-4 sm:p-5">
+      <div class="flex items-center justify-between gap-2 mb-3">
+        <h3 class="font-bold text-vlu-navy text-sm sm:text-base flex items-center gap-2">
+          <span class="w-2 h-4 rounded-full bg-vlu-red inline-block"></span>
+          <span>Các Vị Trí Trọng Yếu Trên Khuôn Viên</span>
+        </h3>
+        <span class="text-[11px] text-slate-400 font-medium hidden sm:inline">Chạm để xem hình ảnh thực tế</span>
+      </div>
       
-      <div class="grid grid-cols-2 sm:grid-cols-5 gap-2.5 text-xs sm:text-sm">
-        <button type="button" onclick="openLandmarkModal('toa-g')" class="p-2.5 rounded-xl border-2 border-red-300 bg-red-50 hover:bg-red-100 text-left transition-all">
-          <div class="font-bold text-vlu-red flex items-center gap-1">📍 Tòa G</div>
-          <div class="text-slate-600 text-[11px] mt-0.5">Lầu 12: Khoa RHM</div>
+      <div class="grid grid-cols-2 sm:grid-cols-5 gap-2.5 text-xs sm:text-sm select-none">
+        <button type="button" onclick="openLandmarkModal('toa-g')" class="p-3 rounded-xl border border-red-200 bg-red-50/60 hover:bg-red-50 hover:border-vlu-red hover:shadow-sm text-left transition-all group">
+          <div class="font-extrabold text-vlu-red flex items-center gap-1.5">
+            <span class="w-2 h-2 rounded-full bg-vlu-red flex-shrink-0"></span>
+            <span>Tòa G</span>
+          </div>
+          <div class="text-slate-600 text-[11px] mt-1 leading-snug">Lầu 12: Khoa RHM</div>
         </button>
 
-        <button type="button" onclick="openLandmarkModal('ham-toa-a')" class="p-2.5 rounded-xl border-2 border-teal-300 bg-teal-50/80 hover:bg-teal-100 text-left transition-all">
-          <div class="font-bold text-teal-900 flex items-center gap-1">🛵🚗 Hầm Tòa A</div>
-          <div class="text-slate-600 text-[11px] mt-0.5">Hầm B3: Xe máy & Ô tô</div>
+        <button type="button" onclick="openLandmarkModal('ham-toa-a')" class="p-3 rounded-xl border border-slate-200 bg-slate-50/70 hover:bg-white hover:border-teal-500 hover:shadow-sm text-left transition-all group">
+          <div class="font-bold text-vlu-navy group-hover:text-teal-700 flex items-center gap-1.5">
+            <span class="w-2 h-2 rounded-full bg-teal-600 flex-shrink-0"></span>
+            <span>Hầm Tòa A</span>
+          </div>
+          <div class="text-slate-600 text-[11px] mt-1 leading-snug">Hầm B3: Xe máy &amp; Ô tô</div>
         </button>
 
-        <button type="button" onclick="openLandmarkModal('ham-toa-i')" class="p-2.5 rounded-xl border border-slate-200 bg-slate-50 hover:bg-slate-100 text-left transition-all">
-          <div class="font-bold text-slate-700 flex items-center gap-1">🛵 Hầm Tòa I</div>
-          <div class="text-slate-600 text-[11px] mt-0.5">Bãi xe KTX</div>
+        <button type="button" onclick="openLandmarkModal('ham-toa-i')" class="p-3 rounded-xl border border-slate-200 bg-slate-50/70 hover:bg-white hover:border-teal-500 hover:shadow-sm text-left transition-all group">
+          <div class="font-bold text-vlu-navy group-hover:text-teal-700 flex items-center gap-1.5">
+            <span class="w-2 h-2 rounded-full bg-teal-400 flex-shrink-0"></span>
+            <span>Hầm Tòa I</span>
+          </div>
+          <div class="text-slate-600 text-[11px] mt-1 leading-snug">Bãi xe máy KTX</div>
         </button>
 
-        <button type="button" onclick="openLandmarkModal('cong-sau')" class="p-2.5 rounded-xl border border-slate-200 bg-slate-50 hover:bg-amber-50 hover:border-amber-300 text-left transition-all">
-          <div class="font-bold text-amber-800 flex items-center gap-1">🚕 Cổng Sau</div>
-          <div class="text-slate-600 text-[11px] mt-0.5">Đón/Trả Grab đối diện Tòa G</div>
+        <button type="button" onclick="openLandmarkModal('cong-sau')" class="p-3 rounded-xl border border-slate-200 bg-slate-50/70 hover:bg-white hover:border-amber-500 hover:shadow-sm text-left transition-all group">
+          <div class="font-bold text-vlu-navy group-hover:text-amber-700 flex items-center gap-1.5">
+            <span class="w-2 h-2 rounded-full bg-amber-500 flex-shrink-0"></span>
+            <span>Cổng Sau</span>
+          </div>
+          <div class="text-slate-600 text-[11px] mt-1 leading-snug">80/68 Dương Quảng Hàm</div>
         </button>
 
-        <button type="button" onclick="openLandmarkModal('loi-di-noi-bo')" class="p-2.5 rounded-xl border border-amber-300 bg-amber-50/80 hover:bg-amber-100 text-left transition-all col-span-2 sm:col-span-1">
-          <div class="font-bold text-amber-900 flex items-center gap-1">🛡️ Lối Đi Nội Bộ</div>
-          <div class="text-slate-600 text-[11px] mt-0.5">Tuyến đường màu cam</div>
+        <button type="button" onclick="openLandmarkModal('loi-di-noi-bo')" class="p-3 rounded-xl border border-slate-200 bg-slate-50/70 hover:bg-white hover:border-orange-500 hover:shadow-sm text-left transition-all col-span-2 sm:col-span-1 group">
+          <div class="font-bold text-vlu-navy group-hover:text-orange-700 flex items-center gap-1.5">
+            <span class="w-2 h-2 rounded-full bg-orange-500 flex-shrink-0"></span>
+            <span>Lối Đi Nội Bộ</span>
+          </div>
+          <div class="text-slate-600 text-[11px] mt-1 leading-snug">Tuyến đi bộ vào Tòa G</div>
         </button>
       </div>
     </section>
@@ -1304,8 +1316,9 @@ if (typeof window !== 'undefined') {
         </div>
       </div>
 
-      <div class="text-center text-xs text-slate-400 border-t border-white/5 pt-3">
-        © 2026 Khoa Răng Hàm Mặt - Trường Đại học Văn Lang.
+      <div class="flex flex-col sm:flex-row items-center justify-between gap-1.5 text-xs text-slate-400 border-t border-white/10 pt-3.5">
+        <span>© 2026 Khoa Răng Hàm Mặt – Trường Đại học Văn Lang.</span>
+        <span class="text-[11px] text-slate-400/80 font-mono">Phiên bản v2.4</span>
       </div>
 
     </div>
@@ -1704,7 +1717,7 @@ if (typeof window !== 'undefined') {
 
       const targetSvgX = 600;
       mapTranslateX = (cw / 2) - (offsetX + targetSvgX * baseScale) * mapScale;
-      mapTranslateY = ch - 25 - (offsetY + baseH) * mapScale;
+      mapTranslateY = ch - 18 - (offsetY + baseH) * mapScale;
 
       updateTransform(true);
     }
@@ -2037,9 +2050,9 @@ if (typeof window !== 'undefined') {
         const isActive = key === tabKey;
         btn.setAttribute('aria-selected', isActive ? 'true' : 'false');
         if (isActive) {
-          btn.className = 'tab-btn flex items-center justify-center py-2 sm:py-2.5 px-3 rounded-lg sm:rounded-xl font-bold text-xs sm:text-base transition-all duration-200 active:scale-95 bg-vlu-red text-white shadow-md border border-red-500';
+          btn.className = 'tab-btn flex items-center justify-center py-2 sm:py-2.5 px-3 rounded-lg font-bold text-xs sm:text-sm md:text-base transition-all duration-200 active:scale-[0.98] bg-vlu-red text-white shadow-sm';
         } else {
-          btn.className = 'tab-btn flex items-center justify-center py-2 sm:py-2.5 px-3 rounded-lg sm:rounded-xl font-bold text-xs sm:text-base transition-all duration-200 active:scale-95 text-slate-700 hover:bg-slate-200/70';
+          btn.className = 'tab-btn flex items-center justify-center py-2 sm:py-2.5 px-3 rounded-lg font-bold text-xs sm:text-sm md:text-base transition-all duration-200 active:scale-[0.98] text-slate-600 hover:text-slate-900 hover:bg-white/70';
         }
       });
 
@@ -2063,19 +2076,23 @@ if (typeof window !== 'undefined') {
       document.getElementById('btnGoogleMapsText').textContent = data.gmapsBtnText;
 
       const stepListEl = document.getElementById('stepList');
-      stepListEl.innerHTML = data.steps.map(step => `
-        <div role="button" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openLandmarkModal('${step.landmarkId}', ${typeof step.imageIndex === 'number' ? step.imageIndex : 0});}" class="flex items-start gap-3 p-3 rounded-xl ${step.highlight ? 'bg-red-50/80 border border-red-200' : 'hover:bg-slate-50 border border-transparent'} transition-all cursor-pointer group" onclick="openLandmarkModal('${step.landmarkId}', ${typeof step.imageIndex === 'number' ? step.imageIndex : 0})">
-          <div class="w-8 h-8 rounded-full ${step.highlight ? 'bg-vlu-red' : step.num === 1 ? 'bg-vlu-navy' : 'bg-blue-600'} text-white font-bold flex items-center justify-center flex-shrink-0 text-sm shadow select-none">${step.num}</div>
+      stepListEl.innerHTML = data.steps.map((step, idx) => {
+        const isLast = idx === data.steps.length - 1;
+        return `
+        <div role="button" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openLandmarkModal('${step.landmarkId}', ${typeof step.imageIndex === 'number' ? step.imageIndex : 0});}" class="relative flex items-start gap-3.5 p-3 sm:p-3.5 rounded-xl ${step.highlight ? 'bg-red-50/75 border border-red-200/90 shadow-sm' : 'bg-white hover:bg-slate-50/90 border border-slate-200/75 hover:border-slate-300'} transition-all cursor-pointer group" onclick="openLandmarkModal('${step.landmarkId}', ${typeof step.imageIndex === 'number' ? step.imageIndex : 0})">
+          ${!isLast ? '<span aria-hidden="true" class="absolute left-[29px] sm:left-[31px] top-11 -bottom-3.5 w-[2px] bg-slate-200 pointer-events-none"></span>' : ''}
+          <div class="relative z-10 w-8 h-8 rounded-full ${step.highlight ? 'bg-vlu-red ring-4 ring-red-100' : 'bg-vlu-navy group-hover:bg-vlu-red'} text-white font-extrabold flex items-center justify-center flex-shrink-0 text-xs sm:text-sm shadow-sm transition-colors select-none">${step.num}</div>
           <div class="flex-1 min-w-0">
-            <h3 class="font-bold ${step.highlight ? 'text-vlu-red' : 'text-slate-900'} text-sm sm:text-base">${step.title}</h3>
-            <p class="text-slate-600 text-xs sm:text-sm mt-0.5">${step.desc}</p>
+            <h3 class="font-bold ${step.highlight ? 'text-vlu-red' : 'text-vlu-navy group-hover:text-vlu-red'} text-sm sm:text-[15px] leading-snug transition-colors">${step.title}</h3>
+            <p class="text-slate-600 text-xs sm:text-sm mt-1 leading-relaxed">${step.desc}</p>
           </div>
-          <span class="text-xs font-semibold ${step.highlight ? 'text-vlu-red bg-red-100 group-hover:bg-red-200' : 'text-blue-600 bg-blue-50 group-hover:bg-blue-100'} px-2 py-1 rounded-lg flex items-center gap-1 self-center flex-shrink-0 transition-colors select-none">
+          <span class="text-xs font-semibold ${step.highlight ? 'text-vlu-red bg-white border border-red-200 group-hover:bg-red-100' : 'text-slate-700 bg-slate-100 group-hover:bg-vlu-navy group-hover:text-white'} px-2.5 py-1.5 rounded-lg flex items-center gap-1.5 self-center flex-shrink-0 transition-all select-none">
             <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 9a2 2 0 012-2h.93a2 2 0 001.664-.89l.812-1.22A2 2 0 0110.07 4h3.86a2 2 0 011.664.89l.812 1.22A2 2 0 0018.07 7H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 13a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
-            <span>Xem ảnh</span>
+            <span class="hidden sm:inline">Xem ảnh</span>
+            <span class="sm:hidden">Ảnh</span>
           </span>
-        </div>
-      `).join('');
+        </div>`;
+      }).join('');
 
       if (tabKey === 'grab') {
         focusCongSau();
